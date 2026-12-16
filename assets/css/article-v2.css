@@ -1,0 +1,48 @@
+/* Loaded only by V2 articles and private V2 previews. */
+.article-format-v2 { min-width: 0; overflow-wrap: anywhere; }
+.article-format-v2 :is(h1,h2,h3,h4,h5) { line-height: 1.25; margin: 2rem 0 1rem; }
+.article-format-v2 h1 { font-size: clamp(2rem, 5vw, 2.5rem); font-weight: 700; }
+.article-format-v2 h2 { font-size: clamp(1.75rem, 4vw, 2rem); font-weight: 650; }
+.article-format-v2 h3 { font-size: 1.55rem; font-weight: 700; }
+.article-format-v2 h4 { font-size: 1.32rem; font-weight: 600; }
+.article-format-v2 h5 { font-size: 1.12rem; font-weight: 500; font-style: italic; }
+.article-format-v2 :is(ul,ol) :is(ul,ol) { margin: .65rem 0 0; padding-left: 1.5rem; }
+.article-format-v2 .notes-list { list-style-position: inside; }
+.article-format-v2 blockquote p:last-child { margin-bottom: 0; }
+.article-format-v2 blockquote footer,
+.article-format-v2 figcaption { color: #d0d0d0; font-size: .95rem; margin-top: .75rem; }
+.article-format-v2 figure { text-align: center; margin: 1.75rem auto; }
+.article-format-v2 figure img { max-width: 100%; height: auto; }
+.article-format-v2 .table { --bs-table-bg: #13172155; --bs-table-border-color: #ffffff40; }
+.article-format-v2 :is(th,td) { min-width: 8rem; padding: .75rem; }
+.article-format-v2 .table-responsive { margin-bottom: 1.5rem; }
+.article-format-v2 :is(pre,.equation) { max-width: 100%; overflow-x: auto; padding: 1rem; }
+.article-format-v2 pre { background: #131721b3; border-radius: .4rem; white-space: pre; }
+.article-format-v2 code { color: #e4eaf1; background: #13172180; padding: .1rem .25rem; }
+.article-format-v2 pre code { padding: 0; background: none; }
+.article-format-v2 math { font-size: 1.1em; }
+.article-format-v2 .inline-equation {
+    display: inline-block;
+    vertical-align: middle;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-block: .12em;
+}
+.article-format-v2 .row.g-5 { margin-inline: 0; }
+.article-format-v2 .wiki-tooltip:not(:focus):not(:hover) .wiki-content { display: none; }
+.article-format-v2 .table-responsive .wiki-content {
+    position: fixed;
+    inset: auto 50% 1rem auto;
+    transform: translateX(50%);
+    max-height: 50vh;
+    overflow-y: auto;
+}
+.article-format-v2 .wiki-tooltip:focus .wiki-content { visibility: visible; opacity: 1; }
+.article-format-v2 .wiki-content { max-width: min(250px, 75vw); font-weight: normal; font-style: normal; }
+@media (max-width: 575px) {
+    .article-format-v2 :is(ol,ul) { padding-left: 1.25rem; }
+    .article-format-v2 blockquote { padding: 1rem; }
+    .article-format-v2 .wiki-tooltip { position: static; }
+    .article-format-v2 .wiki-content { position: fixed; inset: auto 50% 1rem auto; transform: translateX(50%); max-height: 50vh; overflow-y: auto; }
+}
