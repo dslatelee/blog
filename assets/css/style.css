@@ -208,3 +208,29 @@ body::before {
     visibility: visible;
     opacity: 1;
 }
+:focus-visible { outline: 3px solid #ffdc89 !important; outline-offset: 3px; }
+.wiki-tooltip.interactive-tip .wiki-content {
+    visibility: hidden !important;
+    opacity: 0 !important;
+    position: fixed !important;
+    bottom: auto !important;
+    right: auto !important;
+    transform: none !important;
+    max-width: min(80vw, 320px);
+    max-height: 48vh;
+    overflow: auto;
+    font-weight: normal;
+    font-style: normal;
+}
+.wiki-tooltip.interactive-tip.show-definition .wiki-content {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+.interactive-tip .wiki-content::after { display: none; }
+@media (prefers-reduced-motion: reduce) {
+    .carousel-item, .carousel-img, .wiki-content { transition: none !important; }
+}
+
+.article-text { overflow-wrap: anywhere; }
+.article-text .citation-link { color: #c4cbd3; }

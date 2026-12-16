@@ -3,7 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog | Verse</title>
+    <title>Bible Verse | Slate Lee</title>
+    <link rel="canonical" href="https://blog.slatelee.com/verse/">
+    <link rel="alternate" type="application/rss+xml" title="Slate Lee" href="https://blog.slatelee.com/feed.xml">
+    <meta name="description" content="Read a randomly selected Bible passage from Slate Lee’s collection.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://blog.slatelee.com/verse/">
+    <meta property="og:site_name" content="Slate Lee">
+    <meta name="twitter:card" content="summary">
+    <meta property="og:title" content="Bible Verse | Slate Lee">
+    <meta property="og:description" content="Read a randomly selected Bible passage from Slate Lee’s collection.">
+    <meta name="twitter:title" content="Bible Verse | Slate Lee">
+    <meta name="twitter:description" content="Read a randomly selected Bible passage from Slate Lee’s collection.">
     <link rel="icon" type="image/png" href="../assets/images/favicon.png">
     <link href="../assets/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="../assets/css/style.css">
@@ -52,7 +63,7 @@
     </style>
 </head>
 <body>
-    <div class="verse-wrapper">
+    <main class="verse-wrapper" aria-live="polite"><h1 class="visually-hidden">Bible verse</h1>
         <div class="article-text">
             <blockquote>
                 <p id="display-text"></p>
@@ -61,7 +72,7 @@
                 </cite>
             </blockquote>
         </div>
-    </div>
+    </main>
 
     <script>
         const favoriteVerses = [
