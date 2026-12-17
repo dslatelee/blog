@@ -2,22 +2,29 @@
 (() => {
   const carousel = document.querySelector('#carouselExampleControls');
   if (carousel && window.bootstrap) {
-    const control = document.querySelector('#rotation');
     const motion = matchMedia('(prefers-reduced-motion: reduce)');
-    const slides = bootstrap.Carousel.getOrCreateInstance(carousel, {pause:false, interval:8000});
-    let running;
-    function rotate(on) {
-      running = on;
-      if (on) slides.cycle(); else slides.pause();
-      control.textContent = on ? 'Pause slideshow' : 'Resume slideshow';
-      carousel.querySelector('.carousel-inner').setAttribute('aria-live', on ? 'off' : 'polite');
+    const slides = bootstrap.Carousel.getOrCreateInstance(carousel, {pause:false, interval:15000});
+    const inner = carousel.querySelector('.carousel-inner');
+    // A pointer click leaves the arrow focused long after the pointer leaves.
+    // Only keyboard focus should continue pausing the automatic rotation.
+    let hovering = matchMedia('(hover: hover)').matches && carousel.matches(':hover');
+    function update() {
+      const keyboard = carousel.querySelector(':focus-visible');
+      const run = inner.childElementCount>1 && !motion.matches && !hovering && !keyboard && !document.hidden;
+      if (run) slides.cycle(); else slides.pause();
+      inner.setAttribute('aria-live', run ? 'off' : 'polite');
     }
-    rotate(!motion.matches);
-    motion.addEventListener('change', () => rotate(false));
-    carousel.addEventListener('focusin', e => { if (e.target !== control) rotate(false); });
-    control.onclick = () => rotate(!running);
-    carousel.addEventListener('mouseenter', () => slides.pause());
-    carousel.addEventListener('mouseleave', () => { if (running) slides.cycle(); });
+    carousel.addEventListener('pointerenter', e => {
+      if (e.pointerType==='mouse') { hovering=true; update(); }
+    });
+    carousel.addEventListener('pointerleave', () => { hovering=false; update(); });
+    for (const event of ['focusin','focusout','keydown','pointerdown','click']) {
+      carousel.addEventListener(event, () => requestAnimationFrame(update));
+    }
+    window.addEventListener('pageshow', update);
+    motion.addEventListener('change', update);
+    document.addEventListener('visibilitychange', update);
+    update();
   }
 
   document.querySelectorAll('a.citation-link').forEach(link => {
@@ -25,6 +32,18 @@
   });
   document.querySelectorAll('.table-responsive,.equation').forEach(box => {
     if (box.scrollWidth > box.clientWidth) box.tabIndex = 0;
+  });
+  document.addEventListener('click', e => {
+    const link=e.target.closest('a.ref-number, a.citation-link, .contents a[href^="#"]');
+    if (!link) return;
+    const target=document.getElementById(decodeURIComponent(link.hash.slice(1)));
+    if (!target) return;
+    if (link.matches('.citation-link') && link.id) {
+      const number=target.querySelector(':scope > a.ref-number');
+      if (number) number.hash=encodeURIComponent(link.id);
+    }
+    if (!target.matches('a')) target.tabIndex=-1;
+    requestAnimationFrame(() => target.focus({preventScroll:true}));
   });
   let current, closeTimer;
   function close() {
