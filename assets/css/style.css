@@ -400,3 +400,81 @@ body::before {
     }
     .preview-article .wiki-content::after { display:none; }
 }
+
+/* Homepage gallery */
+.gallery-home { color:#f4f0e8; }
+body:has(.gallery-home) .container { max-width:1444px !important; width:96%; }
+.recent-gallery { display:grid; grid-template-columns:1.5fr 1fr; gap:0 14px; }
+.gallery-tile {
+    display:grid; align-items:end; overflow:hidden; border-radius:4px;
+    background:#101413; color:inherit; text-decoration:none; min-width:0;
+}
+.gallery-tile:first-child { grid-row:span 2; }
+.gallery-tile:nth-child(2) { align-self:start; }
+.gallery-tile:nth-child(3) { align-self:end; }
+.gallery-tile:only-child { grid-column:1/-1; max-width:850px; }
+.gallery-tile > * { grid-area:1/1; }
+.frame-support { aspect-ratio:5/2; }
+.gallery-tile > img, .picks-grid > a > img { width:100%; aspect-ratio:5/2; object-fit:cover; }
+.gallery-tile:first-child > img { aspect-ratio:16/9; }
+.tile-copy {
+    z-index:1; padding:3rem 1.25rem 1.1rem; overflow-wrap:anywhere;
+    position:relative; text-shadow:0 1px 4px #0009;
+}
+.tile-copy::before {
+    content:""; position:absolute; inset:-4rem 0 0; z-index:-1; pointer-events:none;
+    background:linear-gradient(transparent,#080f0e10 12%,#080f0e50 32%,#080f0eb8 56%,#080f0eed);
+}
+.gallery-meta { color:#dbdbd1; font-size:.72rem; letter-spacing:.11em; text-transform:uppercase; }
+.tile-copy h2 { font-size:clamp(1.06rem,1.6vw,1.4rem); margin:.4rem 0 0; line-height:1.22; }
+.gallery-tile:first-child .tile-copy { padding:4rem 4% 4%; }
+.gallery-tile:first-child h2 { font:normal clamp(1.75rem,2.8vw,2.75rem)/1.08 Georgia,serif; max-width:670px; margin:.5rem 0 .65rem; }
+.tile-copy p { font-size:.9rem; max-width:560px; color:#e4e3de; margin-bottom:.85rem; }
+.tile-copy .btn { font-size:.87rem; border-color:#ffffff94; padding:.5rem 1rem; }
+.gallery-tile:hover, .picks-grid a:hover { color:white; }
+.gallery-tile:hover img, .picks-grid a:hover img { filter:brightness(1.1); }
+.gallery-tile:hover .btn { background:#f4f0e8; color:#101413; }
+.gallery-under { display:grid; grid-template-columns:2fr 1fr; align-items:center; gap:2rem; margin:1.6rem 0; }
+.picks-heading { display:flex; align-items:baseline; flex-wrap:wrap; justify-content:space-between; gap:.45rem; margin-bottom:1rem; }
+.picks-heading h2 { font:normal 1.6rem Georgia,serif; margin:0; }
+.gallery-under a { color:inherit; text-decoration:none; }
+.picks-heading a { font-size:.88rem; color:#dad9d0; }
+.gallery-under a:hover { text-decoration:underline; text-underline-offset:.2em; }
+.picks-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+.picks-grid .frame-card { border-radius:4px; }
+.picks-grid > a > img { aspect-ratio:3/2; }
+.picks-grid .gallery-meta { margin:.7rem 0 .3rem; font-size:.67rem; }
+.picks-grid h3 { font-size:1.06rem; line-height:1.3; overflow-wrap:anywhere; }
+.gallery-quote { margin:0; border-left:1px solid #ffffff38; padding:.4rem 0 .4rem 1.85rem; font:1.32rem/1.6 Georgia,serif; }
+.gallery-quote span { display:block; margin-top:.65rem; font: .83rem system-ui; color:#cccac1; }
+.gallery-home + footer { border-top:1px solid #ffffff22; padding-top:1rem; }
+@media(min-width:680px) {
+    .gallery-tile:first-child .tile-copy::before { display:none; }
+    .gallery-tile:first-child .tile-copy {
+        background:linear-gradient(75deg,#080f0eef,#080f0ecd 30%,#080f0eab 49%,#080f0e6b 67%,#080f0e22 85%,transparent);
+        padding-right:33%; align-self:stretch; display:flex; flex-direction:column;
+        align-items:flex-start; justify-content:flex-end;
+    }
+}
+@media(max-width:959px) {
+    .recent-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+    .gallery-tile:first-child { grid-column:1/-1; grid-row:auto; }
+    .gallery-under { grid-template-columns:1fr; gap:1rem; }
+    .gallery-quote { font-size:1.1rem; padding-left:1rem; }
+}
+@media(max-width:1120px) {
+    .gallery-tile .tile-copy { padding:2.2rem 1rem 1rem; }
+}
+@media(max-width:679px) {
+    body:has(.gallery-home) .container { width:100%; }
+    .recent-gallery { grid-template-columns:minmax(0,1fr); }
+    .gallery-tile .tile-copy, .gallery-tile:first-child .tile-copy { grid-area:2/1; margin-top:-2.6rem; padding:.95rem; }
+    .tile-copy::before { background:linear-gradient(transparent,#10141320 1.6rem,#10141380 3.5rem,#101413d9 5.2rem,#101413 6.6rem); }
+    .gallery-tile:first-child h2 { font-size:1.65rem; }
+    .picks-grid { grid-template-columns:1fr; gap:1rem; }
+    .picks-grid > * { display:grid; grid-template-columns:36% 1fr; column-gap:.85rem; align-content:center; }
+    .picks-grid .cover-frame,.picks-grid > a > img { grid-row:span 2; align-self:center; }
+    .picks-grid .gallery-meta { margin-top:0; align-self:end; }
+    .picks-grid h3 { margin:0; font-size:1rem; }
+    .picks-heading h2 { font-size:1.32rem; }
+}
