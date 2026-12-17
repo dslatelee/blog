@@ -75,11 +75,13 @@
             </div>
         </div>
     </nav>
-    <main><h1 class="visually-hidden">Articles</h1>
+    <main class="editorial-library">
 
-    <div class="container mt-4">
+    <div class="container">
+        <h1>Articles</h1>
         <form id="library-tools" hidden role="search" class="card border-0 mb-4">
       <label class="visually-hidden" for="query">Search articles and references</label>
+      <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg>
       <input class="form-control" type="search" id="query" autocomplete="off"
         maxlength="300" placeholder="Search articles">
       <details><summary>Filter by tags</summary>
@@ -89,159 +91,115 @@
       </fieldset><div class="tag-picks"><label><input type="checkbox" name="tag" value="abraham"> abraham</label><label><input type="checkbox" name="tag" value="arminianism"> arminianism</label><label><input type="checkbox" name="tag" value="atonement"> atonement</label><label><input type="checkbox" name="tag" value="calvinism"> calvinism</label><label><input type="checkbox" name="tag" value="catholicism"> catholicism</label><label><input type="checkbox" name="tag" value="double payment"> double payment</label><label><input type="checkbox" name="tag" value="early church"> early church</label><label><input type="checkbox" name="tag" value="genesis"> genesis</label><label><input type="checkbox" name="tag" value="ignatius"> ignatius</label><label><input type="checkbox" name="tag" value="imagistic-history"> imagistic-history</label><label><input type="checkbox" name="tag" value="limited atonement"> limited atonement</label><label><input type="checkbox" name="tag" value="mark 7"> mark 7</label><label><input type="checkbox" name="tag" value="metaphysics"> metaphysics</label><label><input type="checkbox" name="tag" value="mytho-history"> mytho-history</label><label><input type="checkbox" name="tag" value="philosophy"> philosophy</label><label><input type="checkbox" name="tag" value="protestantism"> protestantism</label><label><input type="checkbox" name="tag" value="sola scriptura"> sola scriptura</label><label><input type="checkbox" name="tag" value="the book of concord"> the book of concord</label><label><input type="checkbox" name="tag" value="the london baptist confession of faith"> the london baptist confession of faith</label><label><input type="checkbox" name="tag" value="the thirty-nine articles of religion"> the thirty-nine articles of religion</label><label><input type="checkbox" name="tag" value="the westminster confession of faith"> the westminster confession of faith</label><label><input type="checkbox" name="tag" value="theology"> theology</label><label><input type="checkbox" name="tag" value="tradition"> tradition</label><label><input type="checkbox" name="tag" value="trinity"> trinity</label><label><input type="checkbox" name="tag" value="william hasker"> william hasker</label></div></details>
       <div id="selected-tags"></div>
       <p id="match-count" role="status" aria-live="polite"></p></form>
-        <div class="row" id="article-grid">
+        <div id="article-grid">
             
-        <div class="col-md-6 col-lg-4 mb-4" data-slug="1-timothy-2-1-6-4-10-christ-as-ransom-for-all" data-tags="[&quot;atonement&quot;, &quot;calvinism&quot;, &quot;arminianism&quot;, &quot;limited atonement&quot;]">
-            <div class="card h-100 border-0" style="background-color: #45341e29">
-                <span class="cover-frame frame-card"><img width="1600" height="1067" srcset="../assets/images/responsive/covers/1-timothy-2-1-6-4-10-christ-as-ransom-for-all/480.jpg 480w, ../assets/images/responsive/covers/1-timothy-2-1-6-4-10-christ-as-ransom-for-all/800.jpg 800w, ../assets/images/articles/1-timothy-2-1-6-4-10-christ-as-ransom-for-all.jpg 1600w" sizes="(min-width: 992px) 259px, (min-width: 768px) 336px, (min-width: 576px) 516px, calc(100vw - 24px)" src="../assets/images/articles/1-timothy-2-1-6-4-10-christ-as-ransom-for-all.jpg" class="card-img-top img-fluid" alt="cross on a mountain" onerror="this.src='../assets/images/articles/default.jpg'"></span>
-                <div class="card-body d-flex flex-column">
-                    <div class="article-meta">
-                        Slate Lee &nbsp;&middot;&nbsp; 2026-12-15 <span class="reading-time">18 min read</span>
-                    </div>
-                    <h2 class="card-title text-light display-6">1 Timothy 2:1-6; 4:10: Christ As Ransom For All</h2>
-                    <p class="card-text text-white-50">1 Timothy 2:1-6 and 4:10 establish unlimited atonement. Even taking an “all without distinction” reading implies that Christ died for “all without exception.”</p>
-                    <a href="1-timothy-2-1-6-4-10-christ-as-ransom-for-all.html" class="btn btn-light mt-auto">Read Article</a>
-                </div>
+        <div class="grid-entry" data-slug="1-timothy-2-1-6-4-10-christ-as-ransom-for-all" data-tags="[&quot;atonement&quot;, &quot;calvinism&quot;, &quot;arminianism&quot;, &quot;limited atonement&quot;]">
+            <span class="cover-frame frame-card"><img width="1600" height="1067" srcset="../assets/images/responsive/covers/1-timothy-2-1-6-4-10-christ-as-ransom-for-all/480.jpg 480w, ../assets/images/responsive/covers/1-timothy-2-1-6-4-10-christ-as-ransom-for-all/800.jpg 800w, ../assets/images/articles/1-timothy-2-1-6-4-10-christ-as-ransom-for-all.jpg 1600w" sizes="(min-width: 1408px) 312px, (min-width: 1101px) calc(25vw - 40px), (min-width: 801px) calc(33.33vw - 38px), (min-width: 521px) calc(50vw - 30px), calc(50vw - 22px)" src="../assets/images/articles/1-timothy-2-1-6-4-10-christ-as-ransom-for-all.jpg" class="card-img-top img-fluid" alt="cross on a mountain" onerror="this.src='../assets/images/articles/default.jpg'"></span>
+            <div class="caption">
+                <div class="entry-meta"><span class="visually-hidden">Slate Lee </span>Dec 15, 2026 <span class="reading-time">18 min read</span></div>
+                <h2 id="title-1-timothy-2-1-6-4-10-christ-as-ransom-for-all">1 Timothy 2:1-6; 4:10: Christ As Ransom For All</h2>
+                <p class="card-text">1 Timothy 2:1-6 and 4:10 establish unlimited atonement. Even taking an “all without distinction” reading implies that Christ died for “all without exception.”</p>
+                <a class="read-link stretched-link" href="1-timothy-2-1-6-4-10-christ-as-ransom-for-all.html" aria-labelledby="read-1-timothy-2-1-6-4-10-christ-as-ransom-for-all title-1-timothy-2-1-6-4-10-christ-as-ransom-for-all" id="read-1-timothy-2-1-6-4-10-christ-as-ransom-for-all">Read article →</a>
             </div>
         </div>
         
-        <div class="col-md-6 col-lg-4 mb-4" data-slug="2-peter-2-1-an-argument-against-limited-atonement" data-tags="[&quot;atonement&quot;, &quot;calvinism&quot;, &quot;arminianism&quot;, &quot;limited atonement&quot;]">
-            <div class="card h-100 border-0" style="background-color: #38451e29">
-                <span class="cover-frame frame-card"><img width="800" height="500" srcset="../assets/images/responsive/covers/2-peter-2-1-an-argument-against-limited-atonement/480.jpg 480w, ../assets/images/articles/2-peter-2-1-an-argument-against-limited-atonement.jpg 800w" sizes="(min-width: 992px) 259px, (min-width: 768px) 336px, (min-width: 576px) 516px, calc(100vw - 24px)" src="../assets/images/articles/2-peter-2-1-an-argument-against-limited-atonement.jpg" class="card-img-top img-fluid" alt="painting of peter preaching to a crowd" onerror="this.src='../assets/images/articles/default.jpg'"></span>
-                <div class="card-body d-flex flex-column">
-                    <div class="article-meta">
-                        Slate Lee &nbsp;&middot;&nbsp; 2026-11-21 <span class="reading-time">7 min read</span>
-                    </div>
-                    <h2 class="card-title text-light display-6">2 Peter 2:1: An Argument Against Limited Atonement</h2>
-                    <p class="card-text text-white-50">Peter teaches that Christ died for false teachers who will be ultimately lost, showing that atonement is for more than just the elect.</p>
-                    <a href="2-peter-2-1-an-argument-against-limited-atonement.html" class="btn btn-light mt-auto">Read Article</a>
-                </div>
+        <div class="grid-entry" data-slug="2-peter-2-1-an-argument-against-limited-atonement" data-tags="[&quot;atonement&quot;, &quot;calvinism&quot;, &quot;arminianism&quot;, &quot;limited atonement&quot;]">
+            <span class="cover-frame frame-card"><img width="800" height="500" srcset="../assets/images/responsive/covers/2-peter-2-1-an-argument-against-limited-atonement/480.jpg 480w, ../assets/images/articles/2-peter-2-1-an-argument-against-limited-atonement.jpg 800w" sizes="(min-width: 1408px) 312px, (min-width: 1101px) calc(25vw - 40px), (min-width: 801px) calc(33.33vw - 38px), (min-width: 521px) calc(50vw - 30px), calc(50vw - 22px)" src="../assets/images/articles/2-peter-2-1-an-argument-against-limited-atonement.jpg" class="card-img-top img-fluid" alt="painting of peter preaching to a crowd" onerror="this.src='../assets/images/articles/default.jpg'"></span>
+            <div class="caption">
+                <div class="entry-meta"><span class="visually-hidden">Slate Lee </span>Nov 21, 2026 <span class="reading-time">7 min read</span></div>
+                <h2 id="title-2-peter-2-1-an-argument-against-limited-atonement">2 Peter 2:1: An Argument Against Limited Atonement</h2>
+                <p class="card-text">Peter teaches that Christ died for false teachers who will be ultimately lost, showing that atonement is for more than just the elect.</p>
+                <a class="read-link stretched-link" href="2-peter-2-1-an-argument-against-limited-atonement.html" aria-labelledby="read-2-peter-2-1-an-argument-against-limited-atonement title-2-peter-2-1-an-argument-against-limited-atonement" id="read-2-peter-2-1-an-argument-against-limited-atonement">Read article →</a>
             </div>
         </div>
         
-        <div class="col-md-6 col-lg-4 mb-4" data-slug="are-the-ages-of-the-patriarchs-literal" data-tags="[&quot;genesis&quot;, &quot;abraham&quot;, &quot;imagistic-history&quot;, &quot;mytho-history&quot;]">
-            <div class="card h-100 border-0" style="background-color: #241e4529">
-                <span class="cover-frame frame-card"><img width="599" height="489" srcset="../assets/images/responsive/covers/are-the-ages-of-the-patriarchs-literal/480.jpg 480w, ../assets/images/articles/are-the-ages-of-the-patriarchs-literal.jpg 599w" sizes="(min-width: 992px) 259px, (min-width: 768px) 336px, (min-width: 576px) 516px, calc(100vw - 24px)" src="../assets/images/articles/are-the-ages-of-the-patriarchs-literal.jpg" class="card-img-top img-fluid" alt="painting of Abraham, Sarah, and the Angel" onerror="this.src='../assets/images/articles/default.jpg'"></span>
-                <div class="card-body d-flex flex-column">
-                    <div class="article-meta">
-                        Slate Lee &nbsp;&middot;&nbsp; 2026-09-02 <span class="reading-time">7 min read</span>
-                    </div>
-                    <h2 class="card-title text-light display-6">Are the Ages of the Patriarchs Literal?</h2>
-                    <p class="card-text text-white-50">Abraham’s reaction to the promise that he will have a child at 100 implies the ages of his ancestors are intended to be taken figuratively, a piece of evidence that Genesis is imagistic-history.</p>
-                    <a href="are-the-ages-of-the-patriarchs-literal.html" class="btn btn-light mt-auto">Read Article</a>
-                </div>
+        <div class="grid-entry" data-slug="are-the-ages-of-the-patriarchs-literal" data-tags="[&quot;genesis&quot;, &quot;abraham&quot;, &quot;imagistic-history&quot;, &quot;mytho-history&quot;]">
+            <span class="cover-frame frame-card"><img width="599" height="489" srcset="../assets/images/responsive/covers/are-the-ages-of-the-patriarchs-literal/480.jpg 480w, ../assets/images/articles/are-the-ages-of-the-patriarchs-literal.jpg 599w" sizes="(min-width: 1408px) 312px, (min-width: 1101px) calc(25vw - 40px), (min-width: 801px) calc(33.33vw - 38px), (min-width: 521px) calc(50vw - 30px), calc(50vw - 22px)" src="../assets/images/articles/are-the-ages-of-the-patriarchs-literal.jpg" class="card-img-top img-fluid" alt="painting of Abraham, Sarah, and the Angel" onerror="this.src='../assets/images/articles/default.jpg'"></span>
+            <div class="caption">
+                <div class="entry-meta"><span class="visually-hidden">Slate Lee </span>Sep 2, 2026 <span class="reading-time">7 min read</span></div>
+                <h2 id="title-are-the-ages-of-the-patriarchs-literal">Are the Ages of the Patriarchs Literal?</h2>
+                <p class="card-text">Abraham’s reaction to the promise that he will have a child at 100 implies the ages of his ancestors are intended to be taken figuratively, a piece of evidence that Genesis is imagistic-history.</p>
+                <a class="read-link stretched-link" href="are-the-ages-of-the-patriarchs-literal.html" aria-labelledby="read-are-the-ages-of-the-patriarchs-literal title-are-the-ages-of-the-patriarchs-literal" id="read-are-the-ages-of-the-patriarchs-literal">Read article →</a>
             </div>
         </div>
         
-        <div class="col-md-6 col-lg-4 mb-4" data-slug="william-hasker-on-the-trinity-3" data-tags="[&quot;philosophy&quot;, &quot;theology&quot;, &quot;trinity&quot;, &quot;william hasker&quot;, &quot;metaphysics&quot;]">
-            <div class="card h-100 border-0" style="background-color: #451e3b29">
-                <span class="cover-frame frame-card" style="--fit:scale-down"><img width="3000" height="2000" srcset="../assets/images/responsive/covers/william-hasker-on-the-trinity-3/480.webp 480w, ../assets/images/responsive/covers/william-hasker-on-the-trinity-3/800.webp 800w, ../assets/images/articles/william-hasker-on-the-trinity-3.jpg 3000w" sizes="(min-width: 992px) 259px, (min-width: 768px) 336px, (min-width: 576px) 516px, calc(100vw - 24px)" loading="lazy" decoding="async" src="../assets/images/articles/william-hasker-on-the-trinity-3.jpg" class="card-img-top img-fluid" alt="" onerror="this.src='../assets/images/articles/default.jpg'"></span>
-                <div class="card-body d-flex flex-column">
-                    <div class="article-meta">
-                        Slate Lee &nbsp;&middot;&nbsp; 2026-07-21 <span class="reading-time">9 min read</span>
-                    </div>
-                    <h2 class="card-title text-light display-6">William Hasker On The Trinity (Part 3/3)</h2>
-                    <p class="card-text text-white-50">Exploring how we should define the terms “Trinity” and “God” and how one should answer the question, &quot;What is God?”</p>
-                    <a href="william-hasker-on-the-trinity-3.html" class="btn btn-light mt-auto">Read Article</a>
-                </div>
+        <div class="grid-entry" data-slug="william-hasker-on-the-trinity-3" data-tags="[&quot;philosophy&quot;, &quot;theology&quot;, &quot;trinity&quot;, &quot;william hasker&quot;, &quot;metaphysics&quot;]">
+            <span class="cover-frame frame-card" style="--fit:scale-down"><img width="3000" height="2000" srcset="../assets/images/responsive/covers/william-hasker-on-the-trinity-3/480.webp 480w, ../assets/images/responsive/covers/william-hasker-on-the-trinity-3/800.webp 800w, ../assets/images/articles/william-hasker-on-the-trinity-3.jpg 3000w" sizes="(min-width: 1408px) 312px, (min-width: 1101px) calc(25vw - 40px), (min-width: 801px) calc(33.33vw - 38px), (min-width: 521px) calc(50vw - 30px), calc(50vw - 22px)" loading="lazy" decoding="async" src="../assets/images/articles/william-hasker-on-the-trinity-3.jpg" class="card-img-top img-fluid" alt="" onerror="this.src='../assets/images/articles/default.jpg'"></span>
+            <div class="caption">
+                <div class="entry-meta"><span class="visually-hidden">Slate Lee </span>Jul 21, 2026 <span class="reading-time">9 min read</span></div>
+                <h2 id="title-william-hasker-on-the-trinity-3">William Hasker On The Trinity (Part 3/3)</h2>
+                <p class="card-text">Exploring how we should define the terms “Trinity” and “God” and how one should answer the question, &quot;What is God?”</p>
+                <a class="read-link stretched-link" href="william-hasker-on-the-trinity-3.html" aria-labelledby="read-william-hasker-on-the-trinity-3 title-william-hasker-on-the-trinity-3" id="read-william-hasker-on-the-trinity-3">Read article →</a>
             </div>
         </div>
         
-        <div class="col-md-6 col-lg-4 mb-4" data-slug="william-hasker-on-the-trinity-2" data-tags="[&quot;philosophy&quot;, &quot;theology&quot;, &quot;trinity&quot;, &quot;william hasker&quot;, &quot;metaphysics&quot;]">
-            <div class="card h-100 border-0" style="background-color: #45341e29">
-                <span class="cover-frame frame-card" style="--fit:scale-down"><img width="3000" height="2000" srcset="../assets/images/responsive/covers/william-hasker-on-the-trinity-2/480.webp 480w, ../assets/images/responsive/covers/william-hasker-on-the-trinity-2/800.webp 800w, ../assets/images/articles/william-hasker-on-the-trinity-2.jpg 3000w" sizes="(min-width: 992px) 259px, (min-width: 768px) 336px, (min-width: 576px) 516px, calc(100vw - 24px)" loading="lazy" decoding="async" src="../assets/images/articles/william-hasker-on-the-trinity-2.jpg" class="card-img-top img-fluid" alt="" onerror="this.src='../assets/images/articles/default.jpg'"></span>
-                <div class="card-body d-flex flex-column">
-                    <div class="article-meta">
-                        Slate Lee &nbsp;&middot;&nbsp; 2026-07-14 <span class="reading-time">11 min read</span>
-                    </div>
-                    <h2 class="card-title text-light display-6">William Hasker On The Trinity (Part 2/3)</h2>
-                    <p class="card-text text-white-50">Exploring the doctrine of divine processions and how the Father, Son, and Holy Spirit are relationally distinguished.</p>
-                    <a href="william-hasker-on-the-trinity-2.html" class="btn btn-light mt-auto">Read Article</a>
-                </div>
+        <div class="grid-entry" data-slug="william-hasker-on-the-trinity-2" data-tags="[&quot;philosophy&quot;, &quot;theology&quot;, &quot;trinity&quot;, &quot;william hasker&quot;, &quot;metaphysics&quot;]">
+            <span class="cover-frame frame-card" style="--fit:scale-down"><img width="3000" height="2000" srcset="../assets/images/responsive/covers/william-hasker-on-the-trinity-2/480.webp 480w, ../assets/images/responsive/covers/william-hasker-on-the-trinity-2/800.webp 800w, ../assets/images/articles/william-hasker-on-the-trinity-2.jpg 3000w" sizes="(min-width: 1408px) 312px, (min-width: 1101px) calc(25vw - 40px), (min-width: 801px) calc(33.33vw - 38px), (min-width: 521px) calc(50vw - 30px), calc(50vw - 22px)" loading="lazy" decoding="async" src="../assets/images/articles/william-hasker-on-the-trinity-2.jpg" class="card-img-top img-fluid" alt="" onerror="this.src='../assets/images/articles/default.jpg'"></span>
+            <div class="caption">
+                <div class="entry-meta"><span class="visually-hidden">Slate Lee </span>Jul 14, 2026 <span class="reading-time">11 min read</span></div>
+                <h2 id="title-william-hasker-on-the-trinity-2">William Hasker On The Trinity (Part 2/3)</h2>
+                <p class="card-text">Exploring the doctrine of divine processions and how the Father, Son, and Holy Spirit are relationally distinguished.</p>
+                <a class="read-link stretched-link" href="william-hasker-on-the-trinity-2.html" aria-labelledby="read-william-hasker-on-the-trinity-2 title-william-hasker-on-the-trinity-2" id="read-william-hasker-on-the-trinity-2">Read article →</a>
             </div>
         </div>
         
-        <div class="col-md-6 col-lg-4 mb-4" data-slug="william-hasker-on-the-trinity-1" data-tags="[&quot;theology&quot;, &quot;philosophy&quot;, &quot;trinity&quot;, &quot;william hasker&quot;, &quot;metaphysics&quot;]">
-            <div class="card h-100 border-0" style="background-color: #38451e29">
-                <span class="cover-frame frame-card" style="--fit:scale-down"><img width="3000" height="2000" srcset="../assets/images/responsive/covers/william-hasker-on-the-trinity-1/480.webp 480w, ../assets/images/responsive/covers/william-hasker-on-the-trinity-1/800.webp 800w, ../assets/images/articles/william-hasker-on-the-trinity-1.jpg 3000w" sizes="(min-width: 992px) 259px, (min-width: 768px) 336px, (min-width: 576px) 516px, calc(100vw - 24px)" loading="lazy" decoding="async" src="../assets/images/articles/william-hasker-on-the-trinity-1.jpg" class="card-img-top img-fluid" alt="" onerror="this.src='../assets/images/articles/default.jpg'"></span>
-                <div class="card-body d-flex flex-column">
-                    <div class="article-meta">
-                        Slate Lee &nbsp;&middot;&nbsp; 2026-07-09 <span class="reading-time">10 min read</span>
-                    </div>
-                    <h2 class="card-title text-light display-6">William Hasker On The Trinity (Part 1/3)</h2>
-                    <p class="card-text text-white-50">Exploring William Hasker’s model of the Trinity and defining the significant terms “person,” “essence,” and “constitution.”</p>
-                    <a href="william-hasker-on-the-trinity-1.html" class="btn btn-light mt-auto">Read Article</a>
-                </div>
+        <div class="grid-entry" data-slug="william-hasker-on-the-trinity-1" data-tags="[&quot;theology&quot;, &quot;philosophy&quot;, &quot;trinity&quot;, &quot;william hasker&quot;, &quot;metaphysics&quot;]">
+            <span class="cover-frame frame-card" style="--fit:scale-down"><img width="3000" height="2000" srcset="../assets/images/responsive/covers/william-hasker-on-the-trinity-1/480.webp 480w, ../assets/images/responsive/covers/william-hasker-on-the-trinity-1/800.webp 800w, ../assets/images/articles/william-hasker-on-the-trinity-1.jpg 3000w" sizes="(min-width: 1408px) 312px, (min-width: 1101px) calc(25vw - 40px), (min-width: 801px) calc(33.33vw - 38px), (min-width: 521px) calc(50vw - 30px), calc(50vw - 22px)" loading="lazy" decoding="async" src="../assets/images/articles/william-hasker-on-the-trinity-1.jpg" class="card-img-top img-fluid" alt="" onerror="this.src='../assets/images/articles/default.jpg'"></span>
+            <div class="caption">
+                <div class="entry-meta"><span class="visually-hidden">Slate Lee </span>Jul 9, 2026 <span class="reading-time">10 min read</span></div>
+                <h2 id="title-william-hasker-on-the-trinity-1">William Hasker On The Trinity (Part 1/3)</h2>
+                <p class="card-text">Exploring William Hasker’s model of the Trinity and defining the significant terms “person,” “essence,” and “constitution.”</p>
+                <a class="read-link stretched-link" href="william-hasker-on-the-trinity-1.html" aria-labelledby="read-william-hasker-on-the-trinity-1 title-william-hasker-on-the-trinity-1" id="read-william-hasker-on-the-trinity-1">Read article →</a>
             </div>
         </div>
         
-        <div class="col-md-6 col-lg-4 mb-4" data-slug="critical-analysis-of-the-double-payment-argument" data-tags="[&quot;theology&quot;, &quot;atonement&quot;, &quot;calvinism&quot;, &quot;arminianism&quot;, &quot;limited atonement&quot;, &quot;double payment&quot;]">
-            <div class="card h-100 border-0" style="background-color: #241e4529">
-                <span class="cover-frame frame-card"><img width="1600" height="1200" srcset="../assets/images/responsive/covers/critical-analysis-of-the-double-payment-argument/480.jpg 480w, ../assets/images/responsive/covers/critical-analysis-of-the-double-payment-argument/800.jpg 800w, ../assets/images/articles/critical-analysis-of-the-double-payment-argument.jpg 1600w" sizes="(min-width: 992px) 259px, (min-width: 768px) 336px, (min-width: 576px) 516px, calc(100vw - 24px)" loading="lazy" decoding="async" src="../assets/images/articles/critical-analysis-of-the-double-payment-argument.jpg" class="card-img-top img-fluid" alt="a wooden cross with a scarlet cloth wrapped around its arms" onerror="this.src='../assets/images/articles/default.jpg'"></span>
-                <div class="card-body d-flex flex-column">
-                    <div class="article-meta">
-                        Slate Lee &nbsp;&middot;&nbsp; 2026-05-18 <span class="reading-time">12 min read</span>
-                    </div>
-                    <h2 class="card-title text-light display-6">Critical Analysis of the Double Payment Argument</h2>
-                    <p class="card-text text-white-50">The double-payment argument for limited atonement is a mistaken theological argument that assumes a commercial view of atonement and creates problems for the concepts of grace, justification and faith.</p>
-                    <a href="critical-analysis-of-the-double-payment-argument.html" class="btn btn-light mt-auto">Read Article</a>
-                </div>
+        <div class="grid-entry" data-slug="critical-analysis-of-the-double-payment-argument" data-tags="[&quot;theology&quot;, &quot;atonement&quot;, &quot;calvinism&quot;, &quot;arminianism&quot;, &quot;limited atonement&quot;, &quot;double payment&quot;]">
+            <span class="cover-frame frame-card"><img width="1600" height="1200" srcset="../assets/images/responsive/covers/critical-analysis-of-the-double-payment-argument/480.jpg 480w, ../assets/images/responsive/covers/critical-analysis-of-the-double-payment-argument/800.jpg 800w, ../assets/images/articles/critical-analysis-of-the-double-payment-argument.jpg 1600w" sizes="(min-width: 1408px) 312px, (min-width: 1101px) calc(25vw - 40px), (min-width: 801px) calc(33.33vw - 38px), (min-width: 521px) calc(50vw - 30px), calc(50vw - 22px)" loading="lazy" decoding="async" src="../assets/images/articles/critical-analysis-of-the-double-payment-argument.jpg" class="card-img-top img-fluid" alt="a wooden cross with a scarlet cloth wrapped around its arms" onerror="this.src='../assets/images/articles/default.jpg'"></span>
+            <div class="caption">
+                <div class="entry-meta"><span class="visually-hidden">Slate Lee </span>May 18, 2026 <span class="reading-time">12 min read</span></div>
+                <h2 id="title-critical-analysis-of-the-double-payment-argument">Critical Analysis of the Double Payment Argument</h2>
+                <p class="card-text">The double-payment argument for limited atonement is a mistaken theological argument that assumes a commercial view of atonement and creates problems for the concepts of grace, justification and faith.</p>
+                <a class="read-link stretched-link" href="critical-analysis-of-the-double-payment-argument.html" aria-labelledby="read-critical-analysis-of-the-double-payment-argument title-critical-analysis-of-the-double-payment-argument" id="read-critical-analysis-of-the-double-payment-argument">Read article →</a>
             </div>
         </div>
         
-        <div class="col-md-6 col-lg-4 mb-4" data-slug="early-roman-bishops" data-tags="[&quot;theology&quot;, &quot;protestantism&quot;, &quot;catholicism&quot;, &quot;tradition&quot;, &quot;ignatius&quot;, &quot;early church&quot;]">
-            <div class="card h-100 border-0" style="background-color: #451e3b29">
-                <span class="cover-frame frame-card"><img width="1600" height="1067" srcset="../assets/images/responsive/covers/early-roman-bishops/480.jpg 480w, ../assets/images/responsive/covers/early-roman-bishops/800.jpg 800w, ../assets/images/articles/early-roman-bishops.jpg 1600w" sizes="(min-width: 992px) 259px, (min-width: 768px) 336px, (min-width: 576px) 516px, calc(100vw - 24px)" loading="lazy" decoding="async" src="../assets/images/articles/early-roman-bishops.jpg" class="card-img-top img-fluid" alt="St. Peter’s basilica, Italy" onerror="this.src='../assets/images/articles/default.jpg'"></span>
-                <div class="card-body d-flex flex-column">
-                    <div class="article-meta">
-                        Slate Lee &nbsp;&middot;&nbsp; 2026-05-16 <span class="reading-time">15 min read</span>
-                    </div>
-                    <h2 class="card-title text-light display-6">Early Roman Bishops: The First and Second Century Evidence</h2>
-                    <p class="card-text text-white-50">Surveying the New Testament, The Didache, 1 Clement, Hermas, Ignatius, Polycarp, and Roman Catholic scholarship on the presence of a bishop of Rome in the first and second centuries AD.</p>
-                    <a href="early-roman-bishops.html" class="btn btn-light mt-auto">Read Article</a>
-                </div>
+        <div class="grid-entry" data-slug="early-roman-bishops" data-tags="[&quot;theology&quot;, &quot;protestantism&quot;, &quot;catholicism&quot;, &quot;tradition&quot;, &quot;ignatius&quot;, &quot;early church&quot;]">
+            <span class="cover-frame frame-card"><img width="1600" height="1067" srcset="../assets/images/responsive/covers/early-roman-bishops/480.jpg 480w, ../assets/images/responsive/covers/early-roman-bishops/800.jpg 800w, ../assets/images/articles/early-roman-bishops.jpg 1600w" sizes="(min-width: 1408px) 312px, (min-width: 1101px) calc(25vw - 40px), (min-width: 801px) calc(33.33vw - 38px), (min-width: 521px) calc(50vw - 30px), calc(50vw - 22px)" loading="lazy" decoding="async" src="../assets/images/articles/early-roman-bishops.jpg" class="card-img-top img-fluid" alt="St. Peter’s basilica, Italy" onerror="this.src='../assets/images/articles/default.jpg'"></span>
+            <div class="caption">
+                <div class="entry-meta"><span class="visually-hidden">Slate Lee </span>May 16, 2026 <span class="reading-time">15 min read</span></div>
+                <h2 id="title-early-roman-bishops">Early Roman Bishops: The First and Second Century Evidence</h2>
+                <p class="card-text">Surveying the New Testament, The Didache, 1 Clement, Hermas, Ignatius, Polycarp, and Roman Catholic scholarship on the presence of a bishop of Rome in the first and second centuries AD.</p>
+                <a class="read-link stretched-link" href="early-roman-bishops.html" aria-labelledby="read-early-roman-bishops title-early-roman-bishops" id="read-early-roman-bishops">Read article →</a>
             </div>
         </div>
         
-        <div class="col-md-6 col-lg-4 mb-4" data-slug="do-we-have-infallible-oral-tradition" data-tags="[&quot;theology&quot;, &quot;protestantism&quot;, &quot;catholicism&quot;, &quot;sola scriptura&quot;, &quot;tradition&quot;]">
-            <div class="card h-100 border-0" style="background-color: #45341e29">
-                <span class="cover-frame frame-card"><img width="1600" height="1067" srcset="../assets/images/responsive/covers/do-we-have-infallible-oral-tradition/480.jpg 480w, ../assets/images/responsive/covers/do-we-have-infallible-oral-tradition/800.jpg 800w, ../assets/images/articles/do-we-have-infallible-oral-tradition.jpg 1600w" sizes="(min-width: 992px) 259px, (min-width: 768px) 336px, (min-width: 576px) 516px, calc(100vw - 24px)" loading="lazy" decoding="async" src="../assets/images/articles/do-we-have-infallible-oral-tradition.jpg" class="card-img-top img-fluid" alt="bridge over body of water in rome" onerror="this.src='../assets/images/articles/default.jpg'"></span>
-                <div class="card-body d-flex flex-column">
-                    <div class="article-meta">
-                        Slate Lee &nbsp;&middot;&nbsp; 2026-03-31 <span class="reading-time">11 min read</span>
-                    </div>
-                    <h2 class="card-title text-light display-6">Do We Have Infallible Oral Tradition?</h2>
-                    <p class="card-text text-white-50">Examining whether we have infallible oral tradition and how this impacts the Protestant claim that Scripture is the only infallible rule of faith.</p>
-                    <a href="do-we-have-infallible-oral-tradition.html" class="btn btn-light mt-auto">Read Article</a>
-                </div>
+        <div class="grid-entry" data-slug="do-we-have-infallible-oral-tradition" data-tags="[&quot;theology&quot;, &quot;protestantism&quot;, &quot;catholicism&quot;, &quot;sola scriptura&quot;, &quot;tradition&quot;]">
+            <span class="cover-frame frame-card"><img width="1600" height="1067" srcset="../assets/images/responsive/covers/do-we-have-infallible-oral-tradition/480.jpg 480w, ../assets/images/responsive/covers/do-we-have-infallible-oral-tradition/800.jpg 800w, ../assets/images/articles/do-we-have-infallible-oral-tradition.jpg 1600w" sizes="(min-width: 1408px) 312px, (min-width: 1101px) calc(25vw - 40px), (min-width: 801px) calc(33.33vw - 38px), (min-width: 521px) calc(50vw - 30px), calc(50vw - 22px)" loading="lazy" decoding="async" src="../assets/images/articles/do-we-have-infallible-oral-tradition.jpg" class="card-img-top img-fluid" alt="bridge over body of water in rome" onerror="this.src='../assets/images/articles/default.jpg'"></span>
+            <div class="caption">
+                <div class="entry-meta"><span class="visually-hidden">Slate Lee </span>Mar 31, 2026 <span class="reading-time">11 min read</span></div>
+                <h2 id="title-do-we-have-infallible-oral-tradition">Do We Have Infallible Oral Tradition?</h2>
+                <p class="card-text">Examining whether we have infallible oral tradition and how this impacts the Protestant claim that Scripture is the only infallible rule of faith.</p>
+                <a class="read-link stretched-link" href="do-we-have-infallible-oral-tradition.html" aria-labelledby="read-do-we-have-infallible-oral-tradition title-do-we-have-infallible-oral-tradition" id="read-do-we-have-infallible-oral-tradition">Read article →</a>
             </div>
         </div>
         
-        <div class="col-md-6 col-lg-4 mb-4" data-slug="tradition-in-mark-7" data-tags="[&quot;theology&quot;, &quot;protestantism&quot;, &quot;catholicism&quot;, &quot;sola scriptura&quot;, &quot;mark 7&quot;, &quot;tradition&quot;]">
-            <div class="card h-100 border-0" style="background-color: #38451e29">
-                <span class="cover-frame frame-card"><img width="1600" height="1061" srcset="../assets/images/responsive/covers/tradition-in-mark-7/480.jpg 480w, ../assets/images/responsive/covers/tradition-in-mark-7/800.jpg 800w, ../assets/images/articles/tradition-in-mark-7.jpg 1600w" sizes="(min-width: 992px) 259px, (min-width: 768px) 336px, (min-width: 576px) 516px, calc(100vw - 24px)" loading="lazy" decoding="async" src="../assets/images/articles/tradition-in-mark-7.jpg" class="card-img-top img-fluid" alt="room full of books" onerror="this.src='../assets/images/articles/default.jpg'"></span>
-                <div class="card-body d-flex flex-column">
-                    <div class="article-meta">
-                        Slate Lee &nbsp;&middot;&nbsp; 2026-02-25 <span class="reading-time">8 min read</span>
-                    </div>
-                    <h2 class="card-title text-light display-6">Tradition In Mark 7: An Argument For Sola Scriptura</h2>
-                    <p class="card-text text-white-50">Jesus’ dialogue in Mark 7 provides a strong case for sola scriptura by demonstrating that tradition should be subjected to Scripture.</p>
-                    <a href="tradition-in-mark-7.html" class="btn btn-light mt-auto">Read Article</a>
-                </div>
+        <div class="grid-entry" data-slug="tradition-in-mark-7" data-tags="[&quot;theology&quot;, &quot;protestantism&quot;, &quot;catholicism&quot;, &quot;sola scriptura&quot;, &quot;mark 7&quot;, &quot;tradition&quot;]">
+            <span class="cover-frame frame-card"><img width="1600" height="1061" srcset="../assets/images/responsive/covers/tradition-in-mark-7/480.jpg 480w, ../assets/images/responsive/covers/tradition-in-mark-7/800.jpg 800w, ../assets/images/articles/tradition-in-mark-7.jpg 1600w" sizes="(min-width: 1408px) 312px, (min-width: 1101px) calc(25vw - 40px), (min-width: 801px) calc(33.33vw - 38px), (min-width: 521px) calc(50vw - 30px), calc(50vw - 22px)" loading="lazy" decoding="async" src="../assets/images/articles/tradition-in-mark-7.jpg" class="card-img-top img-fluid" alt="room full of books" onerror="this.src='../assets/images/articles/default.jpg'"></span>
+            <div class="caption">
+                <div class="entry-meta"><span class="visually-hidden">Slate Lee </span>Feb 25, 2026 <span class="reading-time">8 min read</span></div>
+                <h2 id="title-tradition-in-mark-7">Tradition In Mark 7: An Argument For Sola Scriptura</h2>
+                <p class="card-text">Jesus’ dialogue in Mark 7 provides a strong case for sola scriptura by demonstrating that tradition should be subjected to Scripture.</p>
+                <a class="read-link stretched-link" href="tradition-in-mark-7.html" aria-labelledby="read-tradition-in-mark-7 title-tradition-in-mark-7" id="read-tradition-in-mark-7">Read article →</a>
             </div>
         </div>
         
-        <div class="col-md-6 col-lg-4 mb-4" data-slug="what-is-sola-scriptura" data-tags="[&quot;theology&quot;, &quot;protestantism&quot;, &quot;sola scriptura&quot;, &quot;the thirty-nine articles of religion&quot;, &quot;the book of concord&quot;, &quot;the westminster confession of faith&quot;, &quot;the london baptist confession of faith&quot;]">
-            <div class="card h-100 border-0" style="background-color: #241e4529">
-                <span class="cover-frame frame-card"><img width="1600" height="1200" srcset="../assets/images/responsive/covers/what-is-sola-scriptura/480.jpg 480w, ../assets/images/responsive/covers/what-is-sola-scriptura/800.jpg 800w, ../assets/images/articles/what-is-sola-scriptura.jpg 1600w" sizes="(min-width: 992px) 259px, (min-width: 768px) 336px, (min-width: 576px) 516px, calc(100vw - 24px)" loading="lazy" decoding="async" src="../assets/images/articles/what-is-sola-scriptura.jpg" class="card-img-top img-fluid" alt="An open bible on glass surface" onerror="this.src='../assets/images/articles/default.jpg'"></span>
-                <div class="card-body d-flex flex-column">
-                    <div class="article-meta">
-                        Slate Lee &nbsp;&middot;&nbsp; 2026-01-27 <span class="reading-time">6 min read</span>
-                    </div>
-                    <h2 class="card-title text-light display-6">What Is Sola Scriptura?</h2>
-                    <p class="card-text text-white-50">Recovering the meaning of sola scriptura from a historically Protestant perspective in the midst of increasing misunderstanding.</p>
-                    <a href="what-is-sola-scriptura.html" class="btn btn-light mt-auto">Read Article</a>
-                </div>
+        <div class="grid-entry" data-slug="what-is-sola-scriptura" data-tags="[&quot;theology&quot;, &quot;protestantism&quot;, &quot;sola scriptura&quot;, &quot;the thirty-nine articles of religion&quot;, &quot;the book of concord&quot;, &quot;the westminster confession of faith&quot;, &quot;the london baptist confession of faith&quot;]">
+            <span class="cover-frame frame-card"><img width="1600" height="1200" srcset="../assets/images/responsive/covers/what-is-sola-scriptura/480.jpg 480w, ../assets/images/responsive/covers/what-is-sola-scriptura/800.jpg 800w, ../assets/images/articles/what-is-sola-scriptura.jpg 1600w" sizes="(min-width: 1408px) 312px, (min-width: 1101px) calc(25vw - 40px), (min-width: 801px) calc(33.33vw - 38px), (min-width: 521px) calc(50vw - 30px), calc(50vw - 22px)" loading="lazy" decoding="async" src="../assets/images/articles/what-is-sola-scriptura.jpg" class="card-img-top img-fluid" alt="An open bible on glass surface" onerror="this.src='../assets/images/articles/default.jpg'"></span>
+            <div class="caption">
+                <div class="entry-meta"><span class="visually-hidden">Slate Lee </span>Jan 27, 2026 <span class="reading-time">6 min read</span></div>
+                <h2 id="title-what-is-sola-scriptura">What Is Sola Scriptura?</h2>
+                <p class="card-text">Recovering the meaning of sola scriptura from a historically Protestant perspective in the midst of increasing misunderstanding.</p>
+                <a class="read-link stretched-link" href="what-is-sola-scriptura.html" aria-labelledby="read-what-is-sola-scriptura title-what-is-sola-scriptura" id="read-what-is-sola-scriptura">Read article →</a>
             </div>
         </div>
         
@@ -249,7 +207,10 @@
     </div>
 
     </main>
-    <footer class="text-center pb-3"><a class="small text-light" href="../feed.xml">Subscribe via RSS</a></footer>
+    <footer class="container editorial-footer">
+        <span>Slate Lee · Theology &amp; Philosophy</span>
+        <a href="../feed.xml">Subscribe via RSS</a>
+    </footer>
     <script src="../assets/js/bootstrap.bundle.min.js"></script>
     <script defer src="../assets/js/library.js"></script>
 </body>

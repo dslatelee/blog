@@ -77,77 +77,84 @@
             </div>
         </div>
     </nav>
-    <main>
-
-
-    <!-- about me -->
-
-    <div class="container p-5 rounded" style="background-color: #4e4e4e29">
-        <div class="row align-items-center g-5"> 
-
+    <main class="container about-page">
+        <!-- about me -->
+        <div class="bio">
             <!-- photo -->
-
-            <div class="col-md-4 mb-4">
+            <figure class="portrait">
                 <img src="../assets/images/headshot2.jpg"
                      width="960" height="904" fetchpriority="high"
                      srcset="../assets/images/responsive/portrait/480.jpg 480w, ../assets/images/headshot2.jpg 960w"
-                     sizes="(min-width: 992px) 220px, (min-width: 768px) 176px, (min-width: 576px) 444px, calc(100vw - 96px)"
-                     class="img-fluid rounded" alt="Picture Of Author">
-            </div>
-
+                     sizes="(min-width: 1300px) 466px, (min-width: 601px) 36vw, calc(100vw - 30px)"
+                     alt="Portrait of Slate Lee">
+            </figure>
             <!-- text -->
-
-            <div class="col-md-8">
-                <h1 class="display-5 fw-bold text-light mb-4">Hello, I'm Slate.</h1>
-                
+            <div>
+                <h1>Hello, I'm Slate.</h1>
                 <p class="text-light">
                     I am an undergraduate at Tennessee Technological University, studying Computer Science, concentrating in Data Science and Artificial Intelligence, with plans to attend seminary after my graduation in 2027.
                 </p>
-                
+
                 <p class="list-unstyled text-light">
                     I am an officer for the apologetics campus ministry Ratio Christi and have had the privelege of leading some of the weekly discussion, covering topics like Christian particularism, the resurrection, the moral argument, and the sociology of belief. I also am a student leader with the campus ministry Chi Alpha and lead a small group.
                 </p>
-                
+
                 <p class="text-light">
                     I created this blog to share and explore with others what I've been thinking about. I've been passionate about theology, philosophy, and technology since middle school. My main interests and areas of study include:
                 </p>
-
-                <div class="row mt-4">
-                    <div class="col-md-4">
-                        <h6 class="text-uppercase text-light ls-1">Theology</h6>
-                        <ul class="list-unstyled text-light">
-                            <li>• Soteriology</li>
-                            <li>• Hell</li>
-                            <li>• Ecclesiology</li>
-                            <li>•&nbsp;Complementarianism & Egalitarianism</li>
-                        </ul>
-                    </div>
-                    <div class="col-md-4">
-                        <h6 class="text-uppercase text-light ls-1">Philosophy</h6>
-                        <ul class="list-unstyled text-light">
-                            <li>• Epistemology</li>
-                            <li>• Free Will</li>
-                        </ul>
-                    </div>
-                    <div class="col-md-4">
-                        <h6 class="text-uppercase text-light ls-1">Technology</h6>
-                        <ul class="list-unstyled text-light">
-                            <li>• Data Science & Artificial Intelligence</li>
-                            <li>• Web Development</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <p class="text-white-50">
-                    contact me: furtherreading.slatelee@gmail.com
-                </p>
-
+                <a class="contact" href="mailto:furtherreading.slatelee@gmail.com">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>furtherreading.slatelee@gmail.com</span>
+                </a>
             </div>
         </div>
-    </div>
-    
-    </main>
 
+        <section class="interests">
+            <h2>Areas of interest</h2>
+            <div class="interest-grid">
+                <div class="interest">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7C9 4 5 4 2 5v14c4-1 7-1 10 2 3-3 6-3 10-2V5c-3-1-7-1-10 2v14"/></svg>
+                    <h3>Theology</h3>
+                    <ul>
+                        <li>Soteriology</li>
+                        <li>Hell</li>
+                        <li>Ecclesiology</li>
+                        <li>Anglicanism</li>
+                        <li>Complementarianism &amp; Egalitarianism</li>
+                    </ul>
+                </div>
+                <div class="interest">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 18c-2 4-8 2-8-2-3-2-2-7 1-8 0-4 5-6 7-2 2-4 7-2 7 2 3 1 4 6 1 8 0 4-6 6-8 2V6M5 8l3 2M19 8l-3 2"/></svg>
+                    <h3>Philosophy</h3>
+                    <ul>
+                        <li>Epistemology</li>
+                        <li>Free Will</li>
+                        <li>Mind-Body Problem</li>
+                        <li>Psychophysical Harmony</li>
+                    </ul>
+                </div>
+                <div class="interest">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></svg>
+                    <h3>Technology</h3>
+                    <ul>
+                        <li>Data Science &amp; Artificial Intelligence</li>
+                        <li>Web Development</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="follow">
+            <div>
+                <h2>Follow my writing</h2>
+                <p>Receive new articles through your preferred RSS reader.</p>
+            </div>
+            <a href="../feed.xml"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="19" r="1"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/></svg>Subscribe via RSS</a>
+        </section>
+    </main>
+    <footer class="container editorial-footer">
+        <span>Slate Lee · Theology &amp; Philosophy</span>
+        <a href="../feed.xml">RSS</a>
+    </footer>
     <script src="../assets/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
