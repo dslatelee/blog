@@ -571,3 +571,35 @@ body:has(.about-page) .container { max-width:1260px !important; }
     .editorial-library #library-tools summary { position:static; margin-top:.5rem; font-size:.8rem; padding:.4rem .65rem; }
     .editorial-footer { font-size:.72rem; }
 }
+
+/* Cover text belongs to the visible frame. Only the image moves when cropped. */
+.cover-frame.original-ratio { aspect-ratio:auto; }
+.cover-frame.original-ratio > img { height:auto; }
+.cover-type {
+    position:absolute; inset:0; pointer-events:none; container-type:size;
+    display:flex; justify-content:var(--ct-horizontal); align-items:var(--ct-vertical);
+    margin:0; isolation:isolate;
+}
+.cover-type > span {
+    --pad:calc(var(--ct-pad) / 100);
+    font-family:var(--ct-face); font-weight:var(--ct-weight); font-style:normal;
+    font-size:min(calc(var(--ct-size) * 1cqw),
+        calc((98 - 2 * var(--ct-edge)) * 1cqw / (var(--ct-length) * 1.12 + 2 * var(--pad))),
+        calc((98 - 2 * var(--ct-edge)) * 1cqh / (var(--ct-lines) * 1.2 + 2 * var(--pad))));
+    line-height:1.16; text-align:var(--ct-align); letter-spacing:normal; text-transform:none;
+    margin:calc(var(--ct-edge) * 1cqh) calc(var(--ct-edge) * 1cqw);
+    padding:calc(var(--pad) * 1em); border-radius:calc(var(--ct-radius) * .01em);
+    color:var(--ct-ink); background:var(--ct-bg); text-shadow:var(--ct-shadow);
+    white-space:pre; flex:none;
+}
+/* Only lettered tiles reserve a separate band for the existing title.
+   Long captions can extend below the picture instead of obscuring its lettering. */
+.frame-mobile .cover-type { bottom:44%; }
+.frame-support .cover-type { bottom:48%; }
+.gallery-tile:has(.lettered) { container-type:inline-size; align-content:start; }
+.gallery-tile:has(.lettered) .tile-copy {
+    grid-area:2/1; margin-top:-24.75cqw; padding:2cqw 4cqw 3cqw;
+    background:linear-gradient(transparent,#101413e6 75%,#101413);
+}
+.gallery-tile:has(.lettered) .tile-copy::before { display:none; }
+.gallery-tile:has(.frame-support.lettered) .tile-copy { margin-top:-19.2cqw; }
